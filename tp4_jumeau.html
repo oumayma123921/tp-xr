@@ -29,17 +29,16 @@
          arjs="trackingMethod: best; sourceType: webcam; debugUIEnabled: false;">
 
   <a-marker id="marqueur" preset="hiro" emitevents="true">
-    <a-entity scale="0.4 0.4 0.4">
-      <!-- COUCHE EXPÉRIENCE : la "machine" (modèle 3D simplifié) -->
-      <a-box id="machine" position="0 0.3 0" width="0.8" height="0.6" depth="0.8" color="#607d8b"></a-box>
+    <a-entity scale="0.3 0.3 0.3">
+    <!-- COUCHE EXPÉRIENCE : la "machine" (modèle 3D simplifié) -->
+    <a-box id="machine" position="0 0.3 0" width="0.8" height="0.6" depth="0.8" color="#607d8b"></a-box>
 
-      <!-- Jauge de température : sa hauteur et sa couleur suivent la donnée -->
-      <a-box id="jauge" position="0.55 0.3 0" width="0.12" height="0.6" depth="0.12" color="#43a047"></a-box>
+    <!-- Jauge de température : sa hauteur et sa couleur suivent la donnée -->
+    <a-box id="jauge" position="0.55 0.3 0" width="0.12" height="0.6" depth="0.12" color="#43a047"></a-box>
 
-      <!-- Valeur affichée : toujours avec son âge (fraîcheur de la donnée) -->
-      <a-text id="mesure" position="0 0.95 0" rotation="-30 0 0" align="center" width="2.2"
-              color="#ffffff" value="--"></a-text>
-    </a-entity>
+    <!-- Valeur affichée : toujours avec son âge (fraîcheur de la donnée) -->
+    <a-text id="mesure" position="0 0.95 0" rotation="-30 0 0" align="center" width="2.2"
+            color="#ffffff" value="--"></a-text>
   </a-marker>
 
   <a-entity camera></a-entity>
